@@ -1,0 +1,100 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-image: url(../images/IMG.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.btn{
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #d9ce8d;
+    border-radius: 30px;
+    color: black;
+    text-decoration: none;
+    transition: 0.3s;
+    animation: anim2 1.8s ease;
+
+}
+
+.btn:hover{
+    transform: scale(1.05);
+    background-color: #c8be78;
+    color: #534c11;
+}
+
+
+.first h1{
+    color: white;
+    font-size: 48px;
+    margin-bottom: 20px;
+    animation: anim1 1.5s ease;
+}
+
+
+
+
+
+
+@keyframes anim1{
+    from{
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes anim2{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-img{
+
+    width: 320px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 15px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    animation: zoom 1.5s ease;
+}
+
+
+
+.card-img img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+
+@keyframes zoom{
+    from{
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
